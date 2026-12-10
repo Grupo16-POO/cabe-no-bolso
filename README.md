@@ -90,7 +90,7 @@ java -cp bin br.com.cabenobolso.test.ValidadorRegrasTest
 
 | Integrante | Contribuição Principal |
 | :--- | :--- |
-| **David Andrius Souza Carneiro** | Telas Java Swing (`MainFrame`), integração UI-controlador, testes de usabilidade e capturas |
+| **[David Andrius Souza Carneiro](https://github.com/David-Andrius)** | Telas Java Swing (`MainFrame`), integração UI-controlador, testes de usabilidade e capturas |
 | **Francisco de Assis Chaves de Brito** | Módulo de otimização (`OtimizadorDespesas`), integração ao controlador e validação do simulador |
 | **João Pedro Alves Ferreira** | Serviço de persistência binária (`PersistenciaArquivo`), integração, testes de I/O e exceções |
 | **Mayara Bonates dos Santos Rodrigues** | Validação e exceções no modelo/UI, bateria `ValidadorRegrasTest` e documentação |
