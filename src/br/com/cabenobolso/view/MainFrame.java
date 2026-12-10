@@ -28,6 +28,8 @@ public class MainFrame extends JFrame implements ActionListener, ListSelectionLi
     private static final NumberFormat MOEDA = NumberFormat.getCurrencyInstance(Locale.forLanguageTag("pt-BR"));
     private final PlanejamentoController controller = new PlanejamentoController();
 
+    // Interface gráfica Java Swing
+    
     // Barra superior
     private JButton btnNovo, btnSalvar, btnCarregar, btnReferencia;
 
